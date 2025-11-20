@@ -84,8 +84,6 @@ out
 .nuxt
 dist
 
-.sql
-
 # Gatsby files
 .cache/
 # Comment in the public line in if your project uses Gatsby and not Next.js
@@ -145,8 +143,9 @@ vite.config.ts.timestamp-*
 /postgres_data
 
 /public
-/package-lock.json
 .escosystem.config.js
 
-#json
-*.json
+# json files should be tracked
+
+# secrets
+src-DDD/infrastructure/configs/firebase_config.json
